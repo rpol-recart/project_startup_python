@@ -1,0 +1,10 @@
+name = "formal"
+version = "0.1.0"
+defaultTargets = ["AppSpec"]
+
+[[lean_lib]]
+name = "AppSpec"
+
+[[lean_exe]]
+name = "export-spec"
+root = "Export"
